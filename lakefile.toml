@@ -1,0 +1,5 @@
+name = "doubao-nobel-cdm-nfw-halo-structure-formation-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
